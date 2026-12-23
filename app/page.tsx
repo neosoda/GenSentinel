@@ -497,6 +497,7 @@ export default function Home() {
               <span>Sans tracking</span>
               <span>&bull;</span>
               <span>Chiffrement local</span>
+              <a className="underline" href="/mentions-legales.html">Mentions légales et confidentialité</a>
             </div>
           </div>
         </div>
